@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Payal Bhandari — Software Engineer building agentic systems, AI infrastructure, and enterprise software at Salesforce.">
+<meta name="description" content="Payal Bhandari — Software Engineer building agentic systems, distributed infrastructure, and enterprise software at Salesforce.">
 <meta name="theme-color" content="#f6f5f1">
 <title>Payal Bhandari — Software Engineer</title>
 <style>
@@ -24,14 +24,20 @@ a:hover{opacity:.62}
 .brand{font-family:var(--serif);font-size:20px;letter-spacing:-.04em}
 .nav-links{display:flex;gap:27px;font-size:12px;color:#686a63;letter-spacing:.04em}
 main{max-width:var(--max);margin:auto;padding:0 30px}
-.hero{min-height:590px;padding:125px 0 95px;display:flex;flex-direction:column;justify-content:center;max-width:850px}
+
+/* Hero Two-Column Split Layout */
+.hero{min-height:590px;padding:110px 0 90px;display:grid;grid-template-columns:minmax(260px,305px) 1fr;gap:56px;align-items:center}
+.portrait-frame{aspect-ratio:3/4;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#eae8e1;box-shadow:0 16px 38px -18px rgba(32,33,31,.16)}
+.portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block}
+.hero-body{min-width:0}
 .eyebrow,.section-kicker{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600}
-.hero h1{font-family:var(--serif);font-size:clamp(54px,9vw,100px);font-weight:400;letter-spacing:-.075em;line-height:.98;margin:24px 0 30px}
+.hero h1{font-family:var(--serif);font-size:clamp(50px,7.5vw,88px);font-weight:400;letter-spacing:-.075em;line-height:.98;margin:18px 0 24px}
 .hero h1 span{font-style:italic;color:#747b70}
-.lede{font-size:clamp(18px,2.1vw,23px);line-height:1.55;max-width:720px;letter-spacing:-.025em}
-.hero-copy{max-width:670px;color:#696b65;margin-top:18px;font-size:15px}
-.hero-meta{display:flex;gap:22px;margin-top:38px;font-size:12px;color:#65675f}
+.lede{font-size:clamp(18px,2.1vw,22px);line-height:1.55;max-width:620px;letter-spacing:-.025em}
+.hero-copy{max-width:610px;color:#696b65;margin-top:16px;font-size:15px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:22px;margin-top:32px;font-size:12px;color:#65675f}
 .hero-meta a{border-bottom:1px solid #aeb0a7;padding-bottom:3px}
+
 .rule{height:1px;background:var(--line)}
 .section{padding:82px 0 88px;display:grid;grid-template-columns:190px 1fr;gap:45px}
 .section-label{padding-top:7px}
@@ -39,40 +45,64 @@ main{max-width:var(--max);margin:auto;padding:0 30px}
 .section-content{min-width:0}
 .section h2{font-family:var(--serif);font-weight:400;font-size:39px;letter-spacing:-.055em;line-height:1.1;margin:0 0 24px}
 .section-intro{max-width:680px;color:#65675f;margin:0 0 42px}
-.role{padding:0 0 42px;margin:0 0 42px;border-bottom:1px solid var(--line)}
+
+/* Roles & Structured Workstreams */
+.role{padding:0 0 44px;margin:0 0 44px;border-bottom:1px solid var(--line)}
 .role:last-child{border:0;margin:0;padding:0}
-.role-top{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:8px}
-.role h3{font-size:20px;letter-spacing:-.035em;margin:0;font-weight:600}
+.role-top{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:6px}
+.role h3{font-size:21px;letter-spacing:-.035em;margin:0;font-weight:600}
 .date{font-size:12px;color:var(--muted);white-space:nowrap}
-.role-sub{font-size:13px;color:var(--muted);margin:0 0 17px}
-.role p{margin:0 0 16px;color:#555750}
-.role ul{list-style:none;padding:0;margin:16px 0 0}
-.role li{position:relative;padding-left:17px;margin:11px 0;color:#555750}
-.role li:before{content:"—";position:absolute;left:0;color:#9aa394}
+.role-sub{font-size:13px;color:var(--muted);margin:0 0 24px}
+.role p{margin:0 0 14px;color:#555750}
 .role strong{color:#292a27;font-weight:600}
+
+.workstream-grid{display:flex;flex-direction:column;gap:18px;margin-top:12px}
+.workstream{background:rgba(255,255,255,.46);border:1px solid var(--line);border-radius:12px;padding:22px 24px}
+.workstream-header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:8px}
+.workstream-title{font-size:16px;font-weight:600;letter-spacing:-.02em;color:var(--ink);margin:0}
+.workstream-tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.workstream-summary{font-size:14.5px;color:#555750;margin:0 0 14px}
+.workstream ul{list-style:none;padding:0;margin:0;border-top:1px solid rgba(220,220,213,.65);padding-top:12px}
+.workstream li{position:relative;padding-left:17px;margin:9px 0;font-size:14.5px;color:#555750}
+.workstream li:last-child{margin-bottom:0}
+.workstream li:before{content:"—";position:absolute;left:0;color:#9aa394}
+
+.role-note{margin-top:22px;padding-top:18px;border-top:1px dashed var(--line);font-size:14.5px;color:#555750}
+
 .project-list{border-top:1px solid var(--line)}
 .project{display:grid;grid-template-columns:1fr auto;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
 .project h3{font-size:17px;margin:0 0 4px;letter-spacing:-.025em}
 .project p{font-size:14px;color:#686a63;margin:0;max-width:620px}
 .project .tag{font-size:11px;color:var(--muted);white-space:nowrap;padding-top:5px}
+
 .outside{max-width:690px;color:#555750}
 .outside p{margin:0 0 17px}
+
 .edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:35px}
 .edu{border-top:1px solid var(--line);padding-top:15px}
 .edu h3{font-size:14px;margin:0 0 4px}
 .edu p{font-size:13px;color:var(--muted);margin:0}
+
 .contact{padding:80px 0 95px;display:grid;grid-template-columns:190px 1fr;gap:45px}
 .contact h2{font-family:var(--serif);font-weight:400;font-size:clamp(38px,6vw,65px);letter-spacing:-.06em;line-height:1.05;margin:0 0 20px}
 .contact-links{display:flex;gap:22px;flex-wrap:wrap;margin-top:27px;font-size:13px}
 .contact-links a{border-bottom:1px solid #aeb0a7;padding-bottom:3px}
+
 footer{border-top:1px solid var(--line);max-width:var(--max);margin:auto;padding:22px 30px 35px;display:flex;justify-content:space-between;color:var(--muted);font-size:11px}
+
+@media(max-width:760px){
+  .hero{grid-template-columns:1fr;gap:32px;min-height:auto;padding:82px 0 68px}
+  .portrait-frame{max-width:290px}
+}
 @media(max-width:700px){
- .nav{padding:14px 20px}.nav-links{gap:14px;font-size:11px}main{padding:0 20px}
- .hero{min-height:550px;padding:95px 0 75px}.section,.contact{grid-template-columns:1fr;gap:18px;padding:60px 0}
- .section-label .section-kicker{position:static}.section h2{font-size:34px}
- .role-top{display:block}.date{display:block;margin-top:3px}
- .project{grid-template-columns:1fr;gap:4px}.project .tag{padding:0}
- .edu-grid{grid-template-columns:1fr}footer{padding:20px}
+  .nav{padding:14px 20px}.nav-links{gap:14px;font-size:11px}main{padding:0 20px}
+  .hero{padding:70px 0 62px}.section,.contact{grid-template-columns:1fr;gap:18px;padding:60px 0}
+  .section-label .section-kicker{position:static}.section h2{font-size:34px}
+  .role-top{display:block}.date{display:block;margin-top:3px}
+  .workstream{padding:18px}
+  .workstream-header{flex-direction:column;gap:2px}
+  .project{grid-template-columns:1fr;gap:4px}.project .tag{padding:0}
+  .edu-grid{grid-template-columns:1fr}footer{padding:20px}
 }
 @media(max-width:430px){.nav-links{gap:10px}.nav-links a{font-size:10px}.brand{font-size:18px}}
 </style>
@@ -86,51 +116,84 @@ footer{border-top:1px solid var(--line);max-width:var(--max);margin:auto;padding
     </div>
   </nav>
 </header>
+
 <main id="top">
+  <!-- Hero Section -->
   <section class="hero" id="about">
-    <div class="eyebrow">Software Engineer · Machine Learning Engineer · Applied AI · San Francisco Bay Area</div>
-    <h1>Payal<br><span>Bhandari.</span></h1>
-    <div class="lede">Engineer building software systems at the intersection of AI and engineering.</div>
-    <p class="hero-copy">M.S. in Computer Science with a specialization in AI, and currently pursuing a second specialization through Stanford’s Professional AI Certification Program. Lately, that means building GPT-2 from scratch!</p>
-    <p class="hero-copy">At Salesforce, I’ve been working on building enterprise-scale integration platforms, intelligent systems, agentic engineering, and AI infrastructure. I’m passionate about building products that solve real-world problems, exploring what’s next in AI, and creating things that make life better.</p>
-    <div class="hero-meta">
-      <a href="mailto:payal9598@gmail.com">Email</a>
-      <a href="https://www.linkedin.com/in/payalbhandari/" target="_blank" rel="noreferrer">LinkedIn</a>
-      <a href="https://github.com/Payal-Bhandari" target="_blank" rel="noreferrer">GitHub</a>
-      <a href="https://scholar.google.com/citations?user=pWlxqLkAAAAJ" target="_blank" rel="noreferrer">Google Scholar</a>
+    <div class="portrait-frame">
+      <img src="assets/profile.jpg" alt="Payal Bhandari">
+    </div>
+    <div class="hero-body">
+      <div class="eyebrow">Software Engineer · Distributed Systems · Applied AI · San Francisco Bay Area</div>
+      <h1>Payal<br><span>Bhandari.</span></h1>
+      <div class="lede">Engineer building software systems at the intersection of AI, distributed systems, and enterprise infrastructure.</div>
+      <p class="hero-copy">M.S. in Computer Science with a specialization in AI, and currently pursuing a second specialization through Stanford’s Professional AI Certification Program.</p>
+      <p class="hero-copy">At Salesforce, I build agentic infrastructure, enterprise integration platforms, and intelligent product experiences—driven by curiosity, solving hard technical challenges, and building at scale.</p>
+      <div class="hero-meta">
+        <a href="mailto:payal9598@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/payalbhandari/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://github.com/Payal-Bhandari" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://scholar.google.com/citations?user=pWlxqLkAAAAJ" target="_blank" rel="noreferrer">Google Scholar</a>
+      </div>
     </div>
   </section>
   <div class="rule"></div>
 
+  <!-- Selected Work Section -->
   <section class="section" id="work">
     <div class="section-label"><div class="section-kicker">01 / Selected work</div></div>
     <div class="section-content">
       <h2>Building systems<br>that make things happen.</h2>
-      <p class="section-intro">My work spans agentic infrastructure, developer platforms, enterprise integrations, technology for health and life sciences, machine learning, applied AI, and recommender systems. I enjoy working across the stack—from platform architecture and backend systems to intelligent product experiences.</p>
+      <p class="section-intro">My work spans distributed systems, agentic infrastructure, developer platforms, enterprise integrations, technology for health and life sciences, machine learning, applied AI, and recommender systems. I enjoy working across the stack—from platform architecture and backend systems to intelligent product experiences.</p>
 
       <article class="role">
         <div class="role-top"><h3>Salesforce</h3><span class="date">2023 — Present</span></div>
         <div class="role-sub">Software Engineer · Member of Technical Staff</div>
 
-        <p><strong>Anypoint Partner Manager</strong><br>I lead day-to-day engineering for agentic systems, building the MCP infrastructure that connects AI agents with enterprise platform capabilities.</p>
-        <ul>
-          <li><strong>Agentic infrastructure.</strong> Architected nearly <strong>30 custom MCP tools</strong> and a centralized MCP server, with reusable interfaces that let agents discover capabilities and execute platform actions.</li>
-          <li><strong>Agent experiences &amp; reliability.</strong> Enabled natural-language workflows through Claude and Slack integrations; drive evaluation of tool selection, input quality, execution correctness, and end-to-end reliability.</li>
-          <li><strong>Platform &amp; retrieval.</strong> Built shared infrastructure for teams to expose platform capabilities to agents and contributed to a LangChain-based RAG architecture.</li>
-        </ul>
-        <p style="margin-top:22px"><strong>Salesforce Flow · Integration</strong><br>Led engineering for reusable integration capabilities that make it easier for teams to build and deploy production-ready workflows.</p>
-        <ul>
-          <li><strong>Integration Templates.</strong> Led end-to-end engineering of the extensible framework and APIs for teams to build, configure, validate, and publish reusable templates. Added custom field mapping and integration capabilities, supporting <strong>100+ pre-configured flows</strong> and adoption by partner teams across the Flow ecosystem.</li>
-          <li><strong>Integration Query Builder.</strong> Owned backend engineering, building APIs and SOQL query construction, validation, caching, and optimization logic. Implemented single-record retrieval and configurable record limits to avoid unnecessary data processing. Optimized targeted retrieval to achieve <strong>millisecond-level execution</strong>, including workflows operating against large record sets.</li>
-        </ul>
-        <p style="margin-top:22px"><strong>Health &amp; Life Sciences Cloud</strong><br>Was part of the founding core engineering team building Salesforce Life Sciences Cloud—a startup-like environment within a large technology company, where priorities moved quickly and the team built foundational product capabilities from the ground up.</p>
-        <ul>
-          <li><strong>Error Log Management.</strong> Led end-to-end engineering and delivery of an observability solution for troubleshooting application errors across backend services and mobile experiences. Designed log ingestion, persistence, filtering, and configurable retention workflows.</li>
-          <li>Built administrative investigation capabilities with multi-dimensional filtering by severity, date, user, device, and error source to help teams triage and diagnose issues.</li>
-          <li><strong>Notifications &amp; alerting.</strong> Developed the notification system and alerting workflows, integrating Salesforce Mobile and platform notifications to improve error visibility and incident response.</li>
-          <li>Delivered permission-aware access and operational tooling for a solution used by <strong>1,000+ users</strong> to investigate and understand application errors.</li>
-        </ul>
-        <p style="margin-top:22px"><strong>Mentorship, collaboration &amp; recognition.</strong> Mentored two interns and three engineers across experience levels, supported onboarding following Salesforce’s IQVIA acquisition, and partnered with engineering, architecture, and product teams to deliver shared platform capabilities. Part of the winning Salesforce Industries Hackathon team for an Einstein AI-powered, agentic patient onboarding solution.</p>
+        <div class="workstream-grid">
+          <!-- Workstream 1 -->
+          <div class="workstream">
+            <div class="workstream-header">
+              <h4 class="workstream-title">Anypoint Partner Manager</h4>
+              <span class="workstream-tag">Agentic Systems &amp; MCP</span>
+            </div>
+            <p class="workstream-summary">Leading day-to-day engineering for agentic systems, building the MCP infrastructure that connects AI agents with enterprise platform capabilities.</p>
+            <ul>
+              <li><strong>Agentic infrastructure.</strong> Architected nearly <strong>30 custom MCP tools</strong> and a centralized MCP server, with reusable interfaces that let agents discover capabilities and execute platform actions.</li>
+              <li><strong>Agent experiences &amp; reliability.</strong> Enabled natural-language workflows through Claude and Slack integrations; drive evaluation of tool selection, input quality, execution correctness, and end-to-end reliability.</li>
+              <li><strong>Platform &amp; retrieval.</strong> Built shared infrastructure for teams to expose platform capabilities to agents and contributed to a LangChain-based RAG architecture.</li>
+            </ul>
+          </div>
+
+          <!-- Workstream 2 -->
+          <div class="workstream">
+            <div class="workstream-header">
+              <h4 class="workstream-title">Salesforce Flow · Integration</h4>
+              <span class="workstream-tag">Developer Platform &amp; Backend</span>
+            </div>
+            <p class="workstream-summary">Led engineering for reusable integration capabilities that make it easier for teams to build and deploy production-ready workflows.</p>
+            <ul>
+              <li><strong>Integration Templates.</strong> Led end-to-end engineering of the extensible framework and APIs for teams to build, configure, validate, and publish reusable templates. Added custom field mapping and integration capabilities, supporting <strong>100+ pre-configured flows</strong> and adoption by partner teams across the Flow ecosystem.</li>
+              <li><strong>Integration Query Builder.</strong> Owned backend engineering, building APIs and SOQL query construction, validation, caching, and optimization logic. Implemented single-record retrieval and configurable record limits to avoid unnecessary data processing. Optimized targeted retrieval to achieve <strong>millisecond-level execution</strong>, including workflows operating against large record sets.</li>
+            </ul>
+          </div>
+
+          <!-- Workstream 3 -->
+          <div class="workstream">
+            <div class="workstream-header">
+              <h4 class="workstream-title">Health &amp; Life Sciences Cloud</h4>
+              <span class="workstream-tag">Founding Engineering &amp; Observability</span>
+            </div>
+            <p class="workstream-summary">Part of the founding core engineering team building Salesforce Life Sciences Cloud—a fast-moving, startup-like environment inside Salesforce building foundational product capabilities from the ground up.</p>
+            <ul>
+              <li><strong>Error Log Management.</strong> Led end-to-end engineering of an observability solution across backend services and mobile experiences, covering log ingestion, persistence, filtering, and configurable retention.</li>
+              <li><strong>Triage &amp; diagnostics.</strong> Built administrative investigation tools with multi-dimensional filtering by severity, date, user, device, and error source.</li>
+              <li><strong>Notifications &amp; alerting.</strong> Developed alerting workflows integrating Salesforce Mobile and platform notifications to improve error visibility and incident response for <strong>1,000+ users</strong> with permission-aware access.</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="role-note"><strong>Leadership &amp; recognition.</strong> Mentored two interns and three engineers across experience levels, supported onboarding following Salesforce’s IQVIA acquisition, and partnered across engineering, architecture, and product teams to ship shared platform capabilities. Winner of the Salesforce Industries Hackathon for an Einstein AI-powered, agentic patient onboarding solution.</p>
       </article>
 
       <article class="role">
@@ -142,19 +205,21 @@ footer{border-top:1px solid var(--line);max-width:var(--max);margin:auto;padding
   </section>
   <div class="rule"></div>
 
+  <!-- Education & Certification Section -->
   <section class="section" id="education">
     <div class="section-label"><div class="section-kicker">02 / Education &amp; certification</div></div>
     <div class="section-content">
       <h2>Learning, always.</h2>
       <div class="edu-grid">
         <div class="edu"><h3>University of California, San Diego</h3><p>M.S. Computer Science · Specialization in AI<br>2021 — 2023 · GPA 3.96</p></div>
-        <div class="edu"><h3>Stanford University</h3><p>Artificial Intelligence Professional Program<br>Deep Generative Models · Language Modeling from Scratch</p></div>
+        <div class="edu"><h3>Stanford University</h3><p>Artificial Intelligence Professional Program<br>Deep Generative Models</p></div>
         <div class="edu"><h3>Savitribai Phule Pune University</h3><p>B.E. Computer Engineering · University Rank 1<br>2016 — 2020</p></div>
       </div>
     </div>
   </section>
   <div class="rule"></div>
 
+  <!-- Projects & Research Section -->
   <section class="section" id="projects">
     <div class="section-label"><div class="section-kicker">03 / Projects &amp; research</div></div>
     <div class="section-content">
@@ -170,18 +235,20 @@ footer{border-top:1px solid var(--line);max-width:var(--max);margin:auto;padding
   </section>
   <div class="rule"></div>
 
+  <!-- Beyond Engineering Section -->
   <section class="section" id="outside">
     <div class="section-label"><div class="section-kicker">04 / Beyond engineering</div></div>
     <div class="section-content">
       <h2>Life outside the terminal.</h2>
       <div class="outside">
         <p>I’m passionate about product building, aesthetics, good food, and really good coffee. I love noticing the small details that make an experience feel considered—whether that’s a product, a space, or a dinner with friends.</p>
-        <p>I’m always curious, always building, and always exploring something new. Lately, that also means going deeper into AI through Stanford’s Artificial Intelligence Professional Program, including deep generative models and language modeling from scratch—yes, building GPT-2 from scratch.</p>
+        <p>I’m always curious, always building, and always exploring something new—drawn to hard technical challenges, building at scale, and bringing thoughtful ideas to life.</p>
       </div>
     </div>
   </section>
   <div class="rule"></div>
 
+  <!-- Contact Section -->
   <section class="contact" id="contact">
     <div class="section-label"><div class="section-kicker">05 / Say hello</div></div>
     <div>
@@ -194,6 +261,7 @@ footer{border-top:1px solid var(--line);max-width:var(--max);margin:auto;padding
     </div>
   </section>
 </main>
+
 <footer><span>© <span id="year"></span> Payal Bhandari</span><span>Designed with curiosity.</span></footer>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
